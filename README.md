@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pydantic_geojson للغة APL
 
 مكتبة pydantic_geojson للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydantic_geojson`.
